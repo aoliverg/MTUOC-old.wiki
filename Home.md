@@ -2,8 +2,10 @@ This is the documentation and tutorial of the components of the MTUOC project.
 
 Chapters:
 
-1. Introduction
+1. Introduction and components
+
 2. Prerequisites and installation
+
 [3. Corpus processing with MTUOC](https://github.com/aoliverg/MTUOC/wiki/3.-Corpus-processing-with-MTUOC)
 
 
