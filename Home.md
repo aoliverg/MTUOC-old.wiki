@@ -4,7 +4,7 @@ Chapters:
 
 [1. Introduction and components](https://github.com/aoliverg/MTUOC/wiki/1.-Introduction-and-components)
 
-2. Prerequisites and installation
+[2. Prerequisites and installation](https://github.com/aoliverg/MTUOC/wiki/2.-Prerequisites-and-installation)
 
 [3. Corpus processing with MTUOC](https://github.com/aoliverg/MTUOC/wiki/3.-Corpus-processing-with-MTUOC)
 
