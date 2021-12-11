@@ -10,4 +10,4 @@ Chapters:
 
 [4. Training MT systems with MTUOC](https://github.com/aoliverg/MTUOC/wiki/4.-Training-MT-systems-with-MTUOC)
 
-[Annex 1. Available MT systems](https://github.com/aoliverg/MTUOC/wiki/Annex 1. Available MT systems)
+[Annex 1. Available MT systems](https://github.com/aoliverg/MTUOC/wiki/Annex-1.-Available-MT-systems)
